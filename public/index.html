@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create user</title>
+  </head>
+  <body>
+    <h1>Create user. Update here. Anoteer update</h1>
+    <form action="localhost:8080/create-user" method="post">
+      <label for="username">Username test</label>
+      <input
+        type="text"
+        name="username"
+        placeholder="Username"
+        class="form-username"
+      />
+      <label for="age">Age</label>
+      <input type="number" class="form-age" name="age" placeholder="Age" />
+      <label for="password">Password</label>
+      <input
+        type="password"
+        class="form-password"
+        name="password"
+        placeholder="Password"
+      />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
